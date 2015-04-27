@@ -1,4 +1,11 @@
-###### Spindle (Research Package) version 1.1.0 stable 
+###### Spindle (Research Package) version 1.1.0 stable 27/04/2015
+
+####General Usage Notes  
+Spindle is a MySql/PHP Open Source application designed for the development of Alternate Reality Games (ARGs) based on Networked Narrative Storytelling (NNS) as part of the research project Principles of Liberty (PoL) conducted by Tabea Hirzel at the SMC University, Zug, Switzerland (http://smcuniversity.com).
+
+*NO support of any kind is provided.
+*NO reliability for any harms to your system are given.
+*Please, install under your own risk!!!
 
 #### Package  
 This package includes:
@@ -71,8 +78,8 @@ This software is developed and distributed as Open Source under the following li
 
 ####Contact information
 
-Developer name: Tabea Hirzel
-E-Mail: thirzel@gmail.com
+>Developer name: Tabea Hirzel
+>E-Mail: thirzel@gmail.com
 
 Github user: thirzel
 Github repository: https://github.com/thirzel/spindle/
