@@ -1,6 +1,6 @@
 ###### Spindle (Research Package) version 1.1.0 stable 
 
-##### Package  
+#### Package  
 This package includes:
   + Standalone version 1.1.0 stable
   + Server based version 1.1.0 stable
