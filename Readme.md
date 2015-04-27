@@ -1,5 +1,19 @@
 ###### Spindle (Research Package) version 1.1.0 stable ######
 
+# Includes
+This version includes the following functionalities:
+  + Agents 
+    ++"user"-"agents" integration (manual only)
+  + Bibliography
+    ++ document upload (enabled)
+    ++ transcript upload (enabled)
+  + Encounters
+    ++ NodeXL download (enabled)
+  + Storylines
+    ++ Page2Stage compatible (ok)
+  + Dramatica 
+    ++ theme relationships (partially automatized
+
 #Configuration
 xx
 
