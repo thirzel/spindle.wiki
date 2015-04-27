@@ -3,61 +3,60 @@
 ####General Usage Notes  
 Spindle is a MySql/PHP Open Source application designed for the development of Alternate Reality Games (ARGs) based on Networked Narrative Storytelling (NNS) as part of the research project Principles of Liberty (PoL) conducted by Tabea Hirzel at the SMC University, Zug, Switzerland (http://smcuniversity.com).
 
-    +NO support of any kind is provided.
-    +NO reliability for any harms to your system are given.
-    +Please, install under your own risk!!!
+    + NO support of any kind is provided.
+    + NO reliability for any harms to your system are given.
+    + Please, install under your own risk!!!
 
 #### Package  
 This package includes:
-  + Standalone version 1.1.0 stable
-  + Server based version 1.1.0 stable
-  + Installable Sql database
-  + Uploadable Sql database with sample files
-  + Documentation
-  + User guide
+    + Standalone version 1.1.0 stable
+    + Server based version 1.1.0 stable
+    + Installable Sql database
+    + Uploadable Sql database with sample files
+    + Documentation
+    + User guide
 
 #### Includes  
 This version includes the following functionalities:
-  + Agents 
-    ++"user"-"agents" integration (manual only)
-  + Bibliography
-    ++ document upload (enabled)
-    ++ transcript upload (enabled)
-  + Encounters
-    ++ NodeXL download (enabled)
-  + Storylines
-    ++ Page2Stage compatible (ok)
-  + Dramatica 
-    ++ theme relationships (partially automatized
+    + Agents 
+      ++"user"-"agents" integration (manual only)
+    + Bibliography
+      ++ document upload (enabled)
+      ++ transcript upload (enabled)
+    + Encounters
+      ++ NodeXL download (enabled)
+    + Storylines
+      ++ Page2Stage compatible (ok)
+    + Dramatica 
+      ++ theme relationships (partially automatized
 
 #### System Requirements (Standalone):
-  + 128 MB RAM
-  + Webbrowser
+    + 128 MB RAM
+    + Webbrowser
 
 #### System Requirements (for local installation):
-  + 128 MB RAM
-  + 192 MB free fixed disk
-  + Windows 2000, XP (Server 2003), Vista (Server 2008), 7
-  + Server environment (XAMPP, LAMP, or similar)
-  + all systems 32 bit (64 bit should also work)
+    + 128 MB RAM
+    + 192 MB free fixed disk
+    + Windows 2000, XP (Server 2003), Vista (Server 2008), 7
+    + Server environment (XAMPP, LAMP, or similar)
+    + all systems 32 bit (64 bit should also work)
 
 #### External Aplications:
 This are software applications which are considered for integration into the software project:
 
-  + Page2Stage (freeware): http://www.page2stage.com/
-  	+ Download: http://sourceforge.net/projects/page2stage/  
+    + Page2Stage (freeware): 
+      + http://www.page2stage.com/
+      + Download: http://sourceforge.net/projects/page2stage/  
 	  
            >Username: WindwardReports.com  
            >Password: XSSZLcYZuWSXRhNXQOM
 
-  + NodeXL (opensource): http://nodexl.codeplex.com/
-  + Dramatica 
+    + NodeXL (opensource): http://nodexl.codeplex.com/
+    + Dramatica 
 	+ Dramatica Pro (commercial): http://dramatica.com/demo
-	+ Dramatica worksheets (free):   
-         http://storymind.com/free.htm#Story Structure
-  + TypingChimp Quick Character (freeware):     
-    http://typingchimp.com/tools/CharacterTool/index.html
-  + AppGini (commercial): http://bigprof.com/appgini/
+	+ Dramatica worksheets (free): http://storymind.com/free.htm#Story Structure
+    + TypingChimp Quick Character (freeware): http://typingchimp.com/tools/CharacterTool/index.html
+    + AppGini (commercial): http://bigprof.com/appgini/
 
 ####Installation
 This package includes an INSTALL file with a detailed installation guide.
@@ -78,12 +77,12 @@ This software is developed and distributed as Open Source under the following li
 
 ####Contact information
 
->Developer name: Tabea Hirzel
->E-Mail: thirzel@gmail.com
+    >Developer name: Tabea Hirzel
+    >E-Mail: thirzel@gmail.com
 
-Github user: thirzel
-Github repository: https://github.com/thirzel/spindle/
-Github website: http://thirzel.github.io/spindle/
+    Github user: thirzel
+    Github repository: https://github.com/thirzel/spindle/
+    Github website: http://thirzel.github.io/spindle/
 
 ####Bugs report
 This package includes a BUGS report file.
