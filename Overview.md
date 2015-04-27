@@ -1,4 +1,4 @@
-###### Spindle (Research Package) version 1.1.0 stable ######  
+###### Spindle (Research Package) version 1.1.0 stable 
 
 ###### Package  
 This package includes:
