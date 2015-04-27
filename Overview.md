@@ -41,10 +41,11 @@ This version includes the following functionalities:
 
   + Page2Stage (freeware): http://www.page2stage.com/
   	++ Download: http://sourceforge.net/projects/page2stage/
-	  Username: WindwardReports.com
-       Password: XSSZLcYZuWSXRhNXQOM
+	  
+           Username: WindwardReports.com
+           Password: XSSZLcYZuWSXRhNXQOM
 
-  + NodeXL (opensource): (http://nodexl.codeplex.com/)
+  + NodeXL (opensource): http://nodexl.codeplex.com/
   + Dramatica 
 	++ Dramatica Pro (commercial): http://dramatica.com/demo
 	++ Dramatica worksheets (free):   
@@ -74,8 +75,8 @@ This software is developed and distributed as Open Source under the following li
 Developer name: Tabea Hirzel
 E-Mail: thirzel@gmail.com
 Github user: thirzel
-Github repository: [Spindle](https://github.com/thirzel/spindle/)
-Github website: [Site](http://thirzel.github.io/spindle/)
+Github repository: https://github.com/thirzel/spindle/
+Github website: http://thirzel.github.io/spindle/
 
 #Bugs report
 This package includes a BUGS report file.
@@ -90,4 +91,4 @@ This package includes a AUTHORS file with full record of all contributions made.
 This package includes a CHANGELOG file with information tracking the changes made to this software.
 
 #News section
-xx
+This package includes a NEWS section file for further information on the project.
