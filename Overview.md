@@ -62,7 +62,7 @@ This are software applications which are considered for integration into the sof
 This package includes an [[INSTALL|installation]] file with a detailed installation guide.
 
 ####Configuration
-See the INSTALL file for details on system and database configurations.
+See the [[INSTALL|installation]] file for details on system and database configurations.
 
 ####Operating instructions
 This package includes a [[USERGUIDE|Guide]] file for details on the use of this file.
@@ -85,7 +85,7 @@ This software is developed and distributed as Open Source under the following [[
     Github website: http://thirzel.github.io/spindle/
 
 ####Bugs report
-This package includes a [[BUGS|Forch]] report file.
+This package includes a [[BUGS|Fork]] report file.
 
 ####Troubleshooting
 No support on software installation, maintenance or use is given.
