@@ -59,7 +59,7 @@ This are software applications which are considered for integration into the sof
     + AppGini (commercial): http://bigprof.com/appgini/
 
 ####Installation
-This package includes an INSTALL file with a detailed installation guide.
+This package includes an INSTALL [[INSTALL|installation]] file with a detailed installation guide.
 
 ####Configuration
 See the INSTALL file for details on system and database configurations.
