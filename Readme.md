@@ -1,5 +1,16 @@
 ###### Spindle (Research Package) version 1.1.0 stable ######
 
+# Package
+This package includes:
+  + Standalone version 1.1.0 stable
+  + Server based version 1.1.0 stable
+  + Installable Sql database
+  + Uploadable Sql database with sample files
+  + Documentation
+  + User guide
+
+
+
 # Includes
 This version includes the following functionalities:
   + Agents 
@@ -14,42 +25,69 @@ This version includes the following functionalities:
   + Dramatica 
     ++ theme relationships (partially automatized
 
-* System Requirements (Standalone):
+# System Requirements (Standalone):
 
   + 128 MB RAM
   + Webbrowser
 
+# System Requirements (for local installation):
 
-#Configuration
-xx
+  + 128 MB RAM
+  + 192 MB free fixed disk
+  + Windows 2000, XP (Server 2003), Vista (Server 2008), 7
+  + all systems 32 bit (64 bit should also work)
+
+# External Aplications:
+
+  + Page2Stage (freeware): http://www.page2stage.com/
+  	++ Download: http://sourceforge.net/projects/page2stage/
+	  Username: WindwardReports.com
+       Password: XSSZLcYZuWSXRhNXQOM
+
+  + NodeXL (opensource): (http://nodexl.codeplex.com/)
+  + Dramatica 
+	++ Dramatica Pro (commercial): http://dramatica.com/demo
+	++ Dramatica worksheets (free):   
+         http://storymind.com/free.htm#Story Structure
+  + TypingChimp Quick Character (freeware):     
+    http://typingchimp.com/tools/CharacterTool/index.html
+  + AppGini (commercial): http://bigprof.com/appgini/
 
 #Installation
-xx
+This package includes an INSTALL file with a detailed installation guide.
+
+#Configuration
+See the INSTALL file for details on system and database configurations.
 
 #Operating instructions
-xx
+This package includes a USERGUIDE file for details on the use of this file.
 
 #Manifest
-xx
+This package includes a MANIFEST file with a complete list of the included files.
 
 #Licensing
-xx
+This software is developed and distributed as Open Source under the following license:
+
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/InteractiveResource" property="dct:title" rel="dct:type">Spindle</span> by <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Tabea Hirzel</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional License</a>.
 
 #Contact information
-xx
+Developer name: Tabea Hirzel
+E-Mail: thirzel@gmail.com
+Github user: thirzel
+Github repository: [Spindle](https://github.com/thirzel/spindle/)
+Github website: [Site](http://thirzel.github.io/spindle/)
 
 #Bugs report
-xx
+This package includes a BUGS report file.
 
 #Troubleshooting
-xx
+No support on software installation, maintenance or use is given.
 
 #Credits
-xx
+This package includes a AUTHORS file with full record of all contributions made. 
 
 #Changelog
-xx
+This package includes a CHANGELOG file with information tracking the changes made to this software.
 
 #News section
 xx
