@@ -38,12 +38,10 @@ This version includes the following functionalities:
 This are software applications which are considered for integration into the software project:
 
   + Page2Stage (freeware): http://www.page2stage.com/
-  	+ Download: http://sourceforge.net/projects/page2stage/
-
+  	+ Download: http://sourceforge.net/projects/page2stage/  
 	  
-           >Username: WindwardReports.com
+           >Username: WindwardReports.com  
            >Password: XSSZLcYZuWSXRhNXQOM
-
 
   + NodeXL (opensource): http://nodexl.codeplex.com/
   + Dramatica 
