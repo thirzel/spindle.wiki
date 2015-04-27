@@ -39,9 +39,11 @@ This are software applications which are considered for integration into the sof
 
   + Page2Stage (freeware): http://www.page2stage.com/
   	+ Download: http://sourceforge.net/projects/page2stage/
+
 	  
            Username: WindwardReports.com
            Password: XSSZLcYZuWSXRhNXQOM
+
 
   + NodeXL (opensource): http://nodexl.codeplex.com/
   + Dramatica 
