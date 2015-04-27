@@ -59,42 +59,42 @@ This are software applications which are considered for integration into the sof
     + AppGini (commercial): http://bigprof.com/appgini/
 
 ####Installation
-This package includes an INSTALL [[INSTALL|installation]] file with a detailed installation guide.
+This package includes an [[INSTALL|installation]] file with a detailed installation guide.
 
 ####Configuration
 See the INSTALL file for details on system and database configurations.
 
 ####Operating instructions
-This package includes a USERGUIDE file for details on the use of this file.
+This package includes a [[USERGUIDE|Guide]] file for details on the use of this file.
 
 ####Manifest
-This package includes a MANIFEST file with a complete list of the included files.
+This package includes a [[MANIFEST|Manifest]] file with a complete list of the included files.
 
 ####Licensing
-This software is developed and distributed as Open Source under the following license:
+This software is developed and distributed as Open Source under the following [[LICENSE|license]]:
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/InteractiveResource" property="dct:title" rel="dct:type">Spindle</span> by <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Tabea Hirzel</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional License</a>.
 
 ####Contact information
 
-    >Developer name: Tabea Hirzel
-    >E-Mail: thirzel@gmail.com
+    Developer name: Tabea Hirzel
+    E-Mail: thirzel@gmail.com
 
     Github user: thirzel
     Github repository: https://github.com/thirzel/spindle/
     Github website: http://thirzel.github.io/spindle/
 
 ####Bugs report
-This package includes a BUGS report file.
+This package includes a [[BUGS|Forch]] report file.
 
 ####Troubleshooting
 No support on software installation, maintenance or use is given.
 
 ####Credits
-This package includes a AUTHORS file with full record of all contributions made. 
+This package includes a [[AUHTORS|Credits]] file with full record of all contributions made. 
 
 ####Changelog
-This package includes a CHANGELOG file with information tracking the changes made to this software.
+This package includes a [[CHANGELOG|Changelog]] file with information tracking the changes made to this software.
 
 ####News section
-This package includes a NEWS section file for further information on the project.
+This package includes a [[NEWS|News]] section file for further information on the project.
