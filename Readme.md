@@ -1,3 +1,5 @@
+###### Spindle (Research Package) version 1.1.0 stable ######
+
 #Configuration
 xx
 
