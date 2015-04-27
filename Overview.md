@@ -41,8 +41,8 @@ This are software applications which are considered for integration into the sof
   	+ Download: http://sourceforge.net/projects/page2stage/
 
 	  
-           Username: WindwardReports.com
-           Password: XSSZLcYZuWSXRhNXQOM
+           >Username: WindwardReports.com
+           >Password: XSSZLcYZuWSXRhNXQOM
 
 
   + NodeXL (opensource): http://nodexl.codeplex.com/
