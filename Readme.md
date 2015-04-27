@@ -14,6 +14,12 @@ This version includes the following functionalities:
   + Dramatica 
     ++ theme relationships (partially automatized
 
+* System Requirements (Standalone):
+
+  + 128 MB RAM
+  + Webbrowser
+
+
 #Configuration
 xx
 
